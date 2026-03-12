@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+/* 전체 배경 중앙 정렬 */
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	background-color: #f0f2f5;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	margin: 0;
+}
+
+/* 폼 컨테이너 */
+form {
+	background: white;
+	padding: 40px;
+	border-radius: 12px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+	width: 300px;
+}
+
+/* ID, PW 감싸는 div */
+form>div>div {
+	margin-bottom: 20px;
+	display: flex;
+	flex-direction: column;
+	font-weight: bold;
+	color: #333;
+	font-size: 14px;
+}
+
+/* 입력창 스타일 */
+input {
+	margin-top: 8px;
+	padding: 12px;
+	border: 1px solid #ddd;
+	border-radius: 6px;
+	font-size: 16px;
+	transition: border-color 0.3s;
+}
+
+input:focus {
+	outline: none;
+	border-color: #007bff;
+}
+
+/* 버튼 스타일 */
+button {
+	width: 100%;
+	padding: 12px;
+	background-color: #007bff;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	font-size: 16px;
+	font-weight: bold;
+	cursor: pointer;
+	transition: background-color 0.3s;
+}
+
+button:hover {
+	background-color: #0056b3;
+}
+</style>
+
+</head>
+<body>
+
+	<form action="login_output2.jsp" method="post">
+		<div>
+			<div>
+				ID : <input name="id">
+			</div>
+			<div>
+				PW : <input name="pw">
+			</div>
+			<div>
+				<button>login</button>
+			</div>
+		</div>
+	</form>
+</body>
+</html>

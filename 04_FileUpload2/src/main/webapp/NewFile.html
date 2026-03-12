@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<!-- 
+		플젝 우클릭 > 빌드패스 > li탭
+		
+		web플젝 > web-inf > lib
+		cos.jar
+		
+		파일 업로드를 하는경우 html 에서 신경쓸게 단 2개
+		1. post
+		2. enctype포장방식)을 multiipart/form-data (박스포장)으 로
+
+ -->
+
+			<form action="FileUpload2" method="post" enctype="multipart/form-data">
+			이름 : <input name ="name">
+			사진 : <input name ="pic" type ="file">
+			기타 : <input name ="etc" type="file">
+			<button>사진업로드!</button>
+			
+			
+			
+			
+			</form>
+</body>
+</html>
