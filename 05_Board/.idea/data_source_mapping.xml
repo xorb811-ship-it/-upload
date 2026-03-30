@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/webapp/jsp/account/account.sql" value="5ba5bc44-7b5f-4e3f-89b8-94cbcf79e493" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/jsp/movie/movie.sql" value="5ba5bc44-7b5f-4e3f-89b8-94cbcf79e493" />
+    <file url="file://$PROJECT_DIR$/src/main/webapp/jsp/review/review.sql" value="5ba5bc44-7b5f-4e3f-89b8-94cbcf79e493" />
+  </component>
+</project>

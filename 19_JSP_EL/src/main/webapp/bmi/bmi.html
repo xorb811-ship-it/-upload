@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>냥냥 BMI 측정기</title>
+<style>
+    /* 폰트 및 기본 배경 */
+    body {
+        background-color: #fff5e6; /* 부드러운 우유빛 주황 */
+        font-family: 'Malgun Gothic', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    /* 메인 카드 박스 */
+    .container {
+        background-color: white;
+        padding: 30px;
+        border-radius: 50px; /* 둥글둥글하게 */
+        box-shadow: 0 10px 0 #ffcc80; /* 입체감 있는 그림자 */
+        width: 350px;
+        position: relative;
+        border: 4px solid #ffb347;
+    }
+
+    /* 고양이 귀 만들기 */
+    .container::before, .container::after {
+        content: "";
+        position: absolute;
+        top: -30px;
+        width: 50px;
+        height: 50px;
+        background-color: #ffb347;
+        border-radius: 10px;
+        z-index: -1;
+    }
+    .container::before { left: 40px; transform: rotate(-15deg); }
+    .container::after { right: 40px; transform: rotate(15deg); }
+
+    /* 제목 스타일 */
+    .title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #e67e22;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+    .title::before { content: "🐾 "; }
+    .title::after { content: " 🐾"; }
+
+    /* 입력창 그룹 */
+    .input-group {
+        margin-bottom: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .input-group span {
+        font-weight: bold;
+        color: #d35400;
+    }
+
+    /* 입력창 스타일 */
+    input[type="text"], input[type="file"] {
+        border: 2px solid #ffd180;
+        border-radius: 15px;
+        padding: 8px 12px;
+        outline: none;
+        width: 180px;
+        transition: border 0.3s;
+    }
+
+    input:focus {
+        border: 2px solid #ffb347;
+    }
+
+    /* 파일 선택 버튼 예쁘게 */
+    input[type="file"] {
+        font-size: 12px;
+        background: #fff;
+    }
+
+    /* 계산 버튼 (젤리 버튼) */
+    .btn-submit {
+        width: 100%;
+        background-color: #ff8a80; /* 분홍색 발바닥 젤리 색 */
+        color: white;
+        border: none;
+        padding: 15px;
+        border-radius: 30px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 10px;
+        box-shadow: 0 5px 0 #e57373;
+        transition: transform 0.1s;
+    }
+
+    .btn-submit:active {
+        transform: translateY(3px);
+        box-shadow: 0 2px 0 #e57373;
+    }
+
+    .btn-submit:hover {
+        background-color: #ff5252;
+    }
+</style>
+</head>
+<body>
+
+    <div class="container">
+        <form action="bmi" method="post" enctype="multipart/form-data">
+            <div class="title">냥냥 BMI 검사</div>
+            
+            <div class="input-group">
+                <span>이름</span> 
+                <input name="name" placeholder="이름냥?">
+            </div>
+            
+            <div class="input-group">
+                <span>키(cm)</span> 
+                <input name="height" placeholder="180">
+            </div>
+            
+            <div class="input-group">
+                <span>체중(kg)</span> 
+                <input name="weight" placeholder="70">
+            </div>
+            
+            <div class="input-group">
+                <span>사진</span> 
+                <input name="pic" type="file">
+            </div>
+            
+            <div>
+                <button type="submit" class="btn-submit">계산해봐냥! 🐾</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

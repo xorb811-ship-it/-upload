@@ -1,0 +1,47 @@
+/* 전체 컨테이너 */
+.all-wrapper {
+    max-width: 600px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    font-family: 'Pretendard', sans-serif;
+}
+
+/* 헤더와 리스트 공통 */
+.wrapper {
+    display: flex;
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+/* 제목 행 (첫 번째 wrapper) */
+.all-wrapper > .wrapper:first-child {
+    background-color: #f8f9fa;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 2px solid #dee2e6;
+}
+
+/* 마지막 줄 바닥선 제거 */
+.wrapper:last-child {
+    justify-content: center;
+    border-bottom: none;
+}
+
+/* 이름/나이 영역 비율 조절 */
+.m-name {
+    flex: 2; /* 이름 영역을 더 넓게 */
+}
+
+.m-age {
+    flex: 1;
+    text-align: center;
+    color: #666;
+}
+
+/* 마우스 올렸을 때 효과 */
+.all-wrapper > .wrapper:not(:first-child):hover {
+    background-color: #f1f3f5;
+    transition: background 0.2s;
+}
